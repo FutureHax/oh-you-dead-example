@@ -1,0 +1,24 @@
+{
+  "id": "oh-you-dead-example",
+  "title": "Oh You Dead! Example Consumer",
+  "description": "Starter template for a module that consumes Oh You Dead! death, revival, and attribution events.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "authors": [],
+  "esmodules": ["scripts/consumer.js"],
+  "library": false,
+  "relationships": {
+    "requires": [
+      {
+        "id": "oh-you-dead",
+        "type": "module",
+        "manifest": "https://downloads.r2plays.games/futurehax/oh-you-dead/latest/module.json",
+        "reason": "Death, revival, and attribution event stream"
+      }
+    ]
+  }
+}
